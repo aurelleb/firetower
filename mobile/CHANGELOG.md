@@ -1,5 +1,88 @@
 # Changelog
 
+## [0.34.0](https://github.com/aurelleb/firetower/compare/mobile-v0.33.0...mobile-v0.34.0) (2026-12-14)
+
+
+### Features
+
+* a project can be filed in a directory, and its workspaces go with it ([f081c27](https://github.com/aurelleb/firetower/commit/f081c2732d8ff4dbdf6ce663c275d8637e2c9f7a))
+* a project shows the artifacts its workspaces made ([7361e35](https://github.com/aurelleb/firetower/commit/7361e35bd998c44e6072836a6c8c9a1df63eb365))
+* **clients:** the sign-in code is eight boxes, and a paste fills them ([94e9f81](https://github.com/aurelleb/firetower/commit/94e9f818b59b280435daab676fa0e6063f4884f5))
+* **clients:** the sign-in code step, in the browser and on the phone ([04adaca](https://github.com/aurelleb/firetower/commit/04adaca2bbfec671157b504378f9b1445a8a4262))
+* **clients:** the sign-in code step, in the browser and on the phone ([d029069](https://github.com/aurelleb/firetower/commit/d0290692c258f2a63292bb675c2ee66d4f868a34)), closes [#640](https://github.com/aurelleb/firetower/issues/640)
+* **desktop:** a window follows a switch made on the same sign-in ([6c8f524](https://github.com/aurelleb/firetower/commit/6c8f524277b97b337d9c18d7fcd3d5a630c10d10))
+* **desktop:** change your own email on the Account page in a browser ([0d785e2](https://github.com/aurelleb/firetower/commit/0d785e23e27f794bdfb5a49c4721f60156fa86ac))
+* **desktop:** invite somebody, and People picks its door from the deployment ([01e9c04](https://github.com/aurelleb/firetower/commit/01e9c04caecca4ac4b7efdf925439dbb3df33e7b))
+* **desktop:** switch organisation from the rail, and give the installation an identity of its own ([9357b92](https://github.com/aurelleb/firetower/commit/9357b92570353923119c0d64f1451396c131dfb0))
+* **desktop:** switch organisation, from the rail and from the phone's header ([6b17062](https://github.com/aurelleb/firetower/commit/6b17062533a9ae07ce3f794dd9bd8f2d69909477))
+* **desktop:** the invitation UI, and the organisation switcher redrawn ([bf81a97](https://github.com/aurelleb/firetower/commit/bf81a97b674ed444cd5275aaa4ad9167fcdcbe75))
+* **desktop:** the switcher draws where you are above where you could go ([ceff5e5](https://github.com/aurelleb/firetower/commit/ceff5e5413e887f7c46d3bea7363120d396df05c))
+* **machines:** a rent request says which organisation is paying ([651a861](https://github.com/aurelleb/firetower/commit/651a861e4a0cf6253b7ed3e8efdb454391fabf50))
+* **machines:** rent a machine, and name no provider in this repository ([08c48bd](https://github.com/aurelleb/firetower/commit/08c48bdfee4f086b2644382561b5b649dda4a272))
+* **machines:** rent a machine, and name no provider in this repository ([b150b7a](https://github.com/aurelleb/firetower/commit/b150b7aa4461e6d3b57366de9bafe5065d97419e))
+* **mobile:** a door for an account in no organisation ([3d97938](https://github.com/aurelleb/firetower/commit/3d9793808841a68c7f35ea834831987f6e8b3fd7))
+* **mobile:** set up an invited account with a code ([7bfbffe](https://github.com/aurelleb/firetower/commit/7bfbffebfd5d63a6a138eaef45cd3a8a1422596c))
+* **mobile:** start a team, and file the workspace into a project ([77a1aa8](https://github.com/aurelleb/firetower/commit/77a1aa891be8b1c3f232a397b766dd5b66d1e840))
+* **mobile:** start a team, and file the workspace into a project ([312fab1](https://github.com/aurelleb/firetower/commit/312fab1d62db99345d38343e43f689202c2960a4))
+* **mobile:** the phone says when a membership has ended ([4b178f3](https://github.com/aurelleb/firetower/commit/4b178f3a28fa2a2a8643bc9ee7435faeab9797eb))
+* **mobile:** the way back to the end of a transcript ([0e12f3d](https://github.com/aurelleb/firetower/commit/0e12f3db429f211139c0fc8157387061464bf2db))
+* **mobile:** the way back to the end of a transcript ([ad02a40](https://github.com/aurelleb/firetower/commit/ad02a405513d277da86bb9c3e1ed0b9eeefc161e))
+* projects — group workspaces without touching who can reach them ([30ae282](https://github.com/aurelleb/firetower/commit/30ae2828b54ec46b5d1916d29a5c618c6ab94abe))
+* projects, and the list page that makes one ([2cf5a75](https://github.com/aurelleb/firetower/commit/2cf5a75675998e1db2b54dc1061dcf121b04238e))
+* **projects:** a project shows the artifacts its workspaces made ([4c0987b](https://github.com/aurelleb/firetower/commit/4c0987b78f8fb4a6dfd1a31bafe63cecbd68d9c5))
+* **selling:** buy an organisation on this surface, and come back with one ([0a2a474](https://github.com/aurelleb/firetower/commit/0a2a474af2eb427af4b9df92b6ef6437bafd1e22))
+* **selling:** buy an organisation on this surface, and come back with one ([5054d36](https://github.com/aurelleb/firetower/commit/5054d36c49d5f268c05456c8a565eae6f70a3f89))
+* **selling:** the machines step, and a flow that fits a phone ([b969c0b](https://github.com/aurelleb/firetower/commit/b969c0bc0e434317263ddbfbb79e1b1d97e144e7))
+* **server:** /auth/me says what you are in each organisation ([fc5834d](https://github.com/aurelleb/firetower/commit/fc5834de2032a9955310b51d310b42c58ddce8a1))
+* **server:** a deployment chooses its ways in, and a code proves an address ([66dc9b1](https://github.com/aurelleb/firetower/commit/66dc9b13cf8bda5d1498d044501d5d4dc8b57956))
+* **server:** a deployment chooses its ways in, and a code proves an address ([7678598](https://github.com/aurelleb/firetower/commit/76785984ddccea9437fad67de27551b6e4668f52))
+* **server:** a mail layer, where no mail configured is a state ([#626](https://github.com/aurelleb/firetower/issues/626)) ([00c6395](https://github.com/aurelleb/firetower/commit/00c639569a5385af9c272e63e81fe441a58e1582))
+* **server:** a project can be made in a directory ([30c4638](https://github.com/aurelleb/firetower/commit/30c4638b202870438b5d1f05c9d622916fe79f37))
+* **server:** a request acts in the organisation its session is looking at (M3a) ([#637](https://github.com/aurelleb/firetower/issues/637)) ([346d164](https://github.com/aurelleb/firetower/commit/346d1647d0f196bbde576c906a1668b4e62ad344))
+* **server:** an organisation for somebody who already has an account ([0129a8c](https://github.com/aurelleb/firetower/commit/0129a8c78d29b9b61ac537d874ff9323493d0bb5))
+* **server:** an organisation for somebody who already has an account ([0508530](https://github.com/aurelleb/firetower/commit/05085300cc315d1785bf2fa3dd70dc5da92e92bd))
+* **server:** create an organisation, with its first administrator ([24e27cd](https://github.com/aurelleb/firetower/commit/24e27cd21b6d0f0971b3194c589a1f82e3a2246f))
+* **server:** create an organisation, with its first administrator ([7e4ac99](https://github.com/aurelleb/firetower/commit/7e4ac997b67d3fe86c4789b907c7f93ea410e205))
+* **server:** invite somebody to an organisation by their email address ([3068b14](https://github.com/aurelleb/firetower/commit/3068b148ebc60b549822df99ae7334b69dea4c5e))
+* **server:** invite somebody to an organisation by their email address ([e574f87](https://github.com/aurelleb/firetower/commit/e574f87ee8111c7b2aa634943ea75e43c28aef22))
+* **server:** sign in as a person, and pick an organisation (M2) ([#631](https://github.com/aurelleb/firetower/issues/631)) ([565363e](https://github.com/aurelleb/firetower/commit/565363e2e7c6002b1b5f9c96ddfae92e4d757ea7))
+* **server:** sign in for the first time with an emailed code ([4020989](https://github.com/aurelleb/firetower/commit/4020989f94c1dd50884866585bf692149e434de4))
+* **server:** the installation has an identity of its own ([bc099c7](https://github.com/aurelleb/firetower/commit/bc099c7eb6fb7088d62a5c2a1879cc51de1cc552))
+* sign up for Firetower Cloud ([8a9d978](https://github.com/aurelleb/firetower/commit/8a9d978d7fd3406be9210d30da3f7a5cdc9802b1))
+* the screens that put workspaces in projects ([6e9ffe4](https://github.com/aurelleb/firetower/commit/6e9ffe45d879b279f3f6a0c31662d57f67e86c91))
+* the sign-in code is eight boxes, and a pasted code is the code ([bb6a102](https://github.com/aurelleb/firetower/commit/bb6a102c2d3de9ec7ea3c5a3bbf23043dc824d89))
+
+
+### Bug Fixes
+
+* **ci:** a squashed pull request must still say what it changes ([4fdd63e](https://github.com/aurelleb/firetower/commit/4fdd63e5a5006731426e96602548e7cad72d33e2))
+* **clients:** one line under the password form, not two ([7261175](https://github.com/aurelleb/firetower/commit/7261175c192cef26aab2debe11f549df6e209d9b))
+* **clients:** stop telling somebody mail is coming when none was sent ([125148d](https://github.com/aurelleb/firetower/commit/125148d029187b35f9818e3949f08be8533d91fd))
+* **clients:** the port test reads a file the same way on every platform ([6ff5741](https://github.com/aurelleb/firetower/commit/6ff5741e6cd25fa45abb965920d9ee4fb7f468c7))
+* **clients:** the signup sentence stops claiming a code was sent ([4599b8c](https://github.com/aurelleb/firetower/commit/4599b8c8900d7d8eafa0cc6ff366d9ac4d3c9ef2))
+* **desktop:** the switcher's menu carries the name it was given ([1a008b0](https://github.com/aurelleb/firetower/commit/1a008b0c9aaa463395745c3e1f5729c553268267))
+* **mobile:** a full window is not a spent account ([7e94592](https://github.com/aurelleb/firetower/commit/7e9459259b880c83a1304cf4bf2d30614ad09d31))
+* **mobile:** draw a relayed turn as a card from the agent that sent it ([5ff7107](https://github.com/aurelleb/firetower/commit/5ff71075077b27067c1a75b6c75caf6b00d2814f))
+* **mobile:** draw a relayed turn as a card from the agent that sent it ([aa002c5](https://github.com/aurelleb/firetower/commit/aa002c5e14128ef09923e2a4dd9b7babb67a0317))
+* **mobile:** say nothing is left, rather than that a limit was reached ([e0fdcc7](https://github.com/aurelleb/firetower/commit/e0fdcc7d4c57403b36c8aa215bdd5206b9309d32))
+* **mobile:** send to a working agent without stopping it first ([7f50bfc](https://github.com/aurelleb/firetower/commit/7f50bfc0390cb6333a50d81d9cd7a11e368a414d))
+* **mobile:** send to a working agent without stopping it first ([5c10fcc](https://github.com/aurelleb/firetower/commit/5c10fcc20a205e3793a23a3046afa63cf0bfd865))
+* **mobile:** the stick's own catch-up is not a hand ([c336eae](https://github.com/aurelleb/firetower/commit/c336eae2ad2c1000d27e4d7e7cf236e5b53aba55))
+* **mobile:** the switcher's reachability is its own read's ([0717c9b](https://github.com/aurelleb/firetower/commit/0717c9b193384803e2e1be1128e9a1ec4d0dec86))
+* **questions:** retire a question its own transcript shows as settled ([5d461ff](https://github.com/aurelleb/firetower/commit/5d461ff8d7f15da5bfec140657bf8dc1aba894cb))
+* **questions:** retire a question its own transcript shows as settled ([4a48edf](https://github.com/aurelleb/firetower/commit/4a48edf28e3b1719bd40b1398dd8a6536ac19d0a))
+* **server:** a rate limit on signing up, keyed on the address it comes from ([473f3db](https://github.com/aurelleb/firetower/commit/473f3db541e5fd740bde9824065a63e5682ed5d3))
+* **server:** a second organisation is isolated but not usable, said out loud ([87c8c68](https://github.com/aurelleb/firetower/commit/87c8c68d11a787844ea69e2ee0e8539d68f995fe))
+* **server:** bound the mail a stock of accounts can buy, and count the caller not the balancer ([0cc25d3](https://github.com/aurelleb/firetower/commit/0cc25d3f64fcfd2dd329dc99dec115a8dc6cf7a6))
+* **server:** place the session when an organisation is adopted ([eb7df5f](https://github.com/aurelleb/firetower/commit/eb7df5f30063dbf6118c433fe34ba47bc1e78541))
+* **server:** place the session when an organisation is adopted ([8ad5ce7](https://github.com/aurelleb/firetower/commit/8ad5ce77fd22b46ec542739bb8cf30ce62a284c3))
+* **server:** say what is measured, and what the exception actually does ([3a91339](https://github.com/aurelleb/firetower/commit/3a91339d16a4596c9e13cf937f3b8932206fcd59))
+
+
+### Performance Improvements
+
+* **desktop:** the switcher's context value does not change every render ([e23559d](https://github.com/aurelleb/firetower/commit/e23559d163b876bda845ae4e7aba281c6eac2768))
+
 ## [0.33.0](https://github.com/firetower-cloud/firetower/compare/mobile-v0.32.0...mobile-v0.33.0) (2026-12-13)
 
 
